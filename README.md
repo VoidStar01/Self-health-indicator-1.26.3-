@@ -9,7 +9,7 @@ Shows the exact tick/second your next natural health regeneration will occur bas
 <img src="screenshots/69c097c1bb1266bc10355e44006e3564abdeb64c.png" alt="Regen Timer Settings" width="100%">
 
 ### Health Display Settings
-<img src="screenshots/f3fbba60677a60f7317e96692f...png" alt="Health Display Settings" width="100%">
+<img src="screenshots/f3fbba60677a60f7317e96692f3c31f67d8a4d30.png" alt="Health Display Settings" width="100%">
 
 ## Install
 1. Download `regentimer-1.0.0+26.3.jar` from the **Releases** page.
