@@ -4,7 +4,7 @@ Shows the exact tick/second your next natural health regeneration will occur bas
 ## Screenshots
 
 ### In-Game HUD
-<img src="screenshots/1000091443.png" alt="In-Game HUD" width="100%">
+<img src="69c097c1bb1266bc10355e44006e3564abdeb64c.png" alt="In-Game HUD" width="100%">
 
 ### Regen Timer Settings
 <img src="screenshots/1000091444.png" alt="Regen Timer Settings" width="100%">
