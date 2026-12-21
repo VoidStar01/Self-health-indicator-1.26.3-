@@ -2,6 +2,17 @@
 
 Shows the exact tick/second your next natural health regeneration will occur based on your current food level and saturation, along with a configurable on-screen health display.
 
+## Screenshots
+
+### In-Game HUD
+[screenshots/1000091443.png]
+
+### Regen Timer Settings
+[screenshots/1000091444.png]
+
+### Health Display Settings
+[screenshots/1000091445.png]
+
 ## Install
 1. Download `regentimer-1.0.0+26.3.jar` from the **Releases** page.
 2. Place the `.jar` file in your `.minecraft/mods` folder.
