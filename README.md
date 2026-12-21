@@ -1,16 +1,15 @@
 # Regen Timer 1.0.0 for Minecraft 26.3 (Fabric)
 
 Shows the exact tick/second your next natural health regeneration will occur based on your current food level and saturation, along with a configurable on-screen health display.
-## Screenshots
 
 ### In-Game HUD
-<img src="69c097c1bb1266bc10355e44006e3564abdeb64c.png" alt="In-Game HUD" width="100%">
+<img src="screenshots/69c097c1bb1266bc10355e44006e3564abdeb64c.png" alt="In-Game HUD" width="100%">
 
 ### Regen Timer Settings
-<img src="screenshots/1000091444.png" alt="Regen Timer Settings" width="100%">
+<img src="screenshots/6b3165832df594ea023ac9982...png" alt="Regen Timer Settings" width="100%">
 
 ### Health Display Settings
-<img src="screenshots/1000091445.png" alt="Health Display Settings" width="100%">
+<img src="screenshots/f3fbba60677a60f7317e96692f...png" alt="Health Display Settings" width="100%">
 
 ## Install
 1. Download `regentimer-1.0.0+26.3.jar` from the **Releases** page.
