@@ -1,1 +1,28 @@
-
+{
+	"schemaVersion": 1,
+	"id": "regentimer",
+	"version": "1.0.0+26.3",
+	"name": "Regen Timer",
+	"description": "Shows the exact tick/second your next natural health regeneration will occur, based on your current food level and saturation.",
+	"authors": [
+		"you"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/regentimer/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.regentimer.client.RegenTimerModClient"
+		],
+		"modmenu": [
+			"com.regentimer.client.RegenModMenuIntegration"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*",
+		"yet_another_config_lib_v3": "*"
+	}
+}
