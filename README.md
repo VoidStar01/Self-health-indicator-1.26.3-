@@ -1,13 +1,21 @@
-Regen Timer 1.0.0 for Minecraft 26.3 (Fabric)
+# Regen Timer 1.0.0 for Minecraft 26.3 (Fabric)
 
-INSTALL
-  Put regentimer-1.0.0+26.3.jar in your .minecraft/mods folder.
+Shows the exact tick/second your next natural health regeneration will occur based on your current food level and saturation, along with a configurable on-screen health display.
 
-REQUIRES
-  - Minecraft 26.3 (Java Edition)
-  - Fabric Loader 0.19.5 or newer
-  - Fabric API for 26.3 (0.165.0+26.3 or newer)
-  - YetAnotherConfigLib (YACL) for 26.3
-  - Java 25
-  Mod Menu is optional.
+## Install
+1. Download `regentimer-1.0.0+26.3.jar` from the **Releases** page.
+2. Place the `.jar` file in your `.minecraft/mods` folder.
 
+## Requires
+- Minecraft 26.3 (Java Edition)
+- Fabric Loader 0.19.5 or newer
+- Fabric API for 26.3 (0.165.0+26.3 or newer)
+- YetAnotherConfigLib (YACL) for 26.3
+- Java 25
+
+*Mod Menu is optional (used to open the in-game config screen).*
+
+## Building from Source
+1. Ensure Java 25 and Gradle 9.5+ are installed.
+2. Adjust `yacl_version` and `modmenu_version` in `gradle.properties` if needed for your local setup.
+3. Run `gradle build` — the compiled `.jar` will be output to `build/libs/`.
